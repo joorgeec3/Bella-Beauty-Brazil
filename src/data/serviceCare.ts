@@ -284,6 +284,7 @@ const browLaminationFaqs: CareByLanguage = {
       ['Do I need a patch test?', 'Yes, if it’s your first time having lamination or tint with us. It’s done at least 48 hours before your appointment. Message us on WhatsApp to arrange it.'],
       ['Can I have it with a lash lift?', 'Yes. Many clients book Brow Lamination and Lash Lift & Tint together for a fresh, low-maintenance look.'],
       ['Will it work on very sparse brows?', 'Lamination repositions the hairs you already have, so it works best when there is enough hair to work with. For very sparse brows, ask about Exos Hair Brows or Nano Strokes.'],
+      ['Where are you, and is it close to Coorparoo or Annerley?', 'Bella Beauty Brazil is at Suite 3, 412 Logan Road, Greenslopes, on Brisbane’s Southside, a short drive from Coorparoo, Annerley, Stones Corner, Holland Park and Camp Hill. You can book Brow Lamination online at any time.'],
     ],
   },
   pt: {
