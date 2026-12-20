@@ -177,6 +177,7 @@ const shadowCopy: Record<Language, NanoText> = {
       { q: 'What is the difference between Shadow Brows and microblading (Nano Strokes)?', a: 'Shadow Brows creates a soft, shaded effect similar to brow powder. My Nano Strokes technique uses a Tebori hand tool to create individual hair-like strokes.' },
       { q: 'Will my brows look too bold?', a: 'Shadow Brows can be soft and subtle. I personalise the shape, colour and shading intensity to suit your features and preferred look.' },
       { q: 'How do you choose the shape and colour?', a: 'I assess your natural brows and facial features, then discuss the shape and colour with you before treatment.' },
+      { q: 'Where do you do Shadow Brows cosmetic tattoo?', a: 'At Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, on Brisbane’s Southside, a short drive from Coorparoo, Annerley, Stones Corner, Holland Park, Camp Hill and Tarragindi. You can book online at any time.' },
     ],
   },
   pt: {
@@ -193,6 +194,7 @@ const shadowCopy: Record<Language, NanoText> = {
       { q: 'Qual é a diferença entre Shadow Brows e Nano Strokes?', a: 'Shadow Brows cria um efeito sombreado suave, semelhante ao de um pó para sobrancelhas. A técnica Nano Strokes utiliza uma ferramenta manual Tebori para criar traços individuais que imitam fios.' },
       { q: 'Minhas sobrancelhas ficarão muito marcadas?', a: 'O resultado pode ser suave e discreto. Personalizo o formato, a cor e a intensidade do sombreado conforme seus traços e preferências.' },
       { q: 'Como você escolhe o formato e a cor?', a: 'Avalio suas sobrancelhas naturais e seus traços faciais e converso com você sobre o formato e a cor antes do procedimento.' },
+      { q: 'Onde é feito o Shadow Brows?', a: 'Na Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, na região Southside de Brisbane, perto de Coorparoo, Annerley, Stones Corner, Holland Park, Camp Hill e Tarragindi. Você pode agendar online a qualquer momento.' },
     ],
   },
   es: {
@@ -209,6 +211,7 @@ const shadowCopy: Record<Language, NanoText> = {
       { q: '¿Cuál es la diferencia entre Shadow Brows y Nano Strokes?', a: 'Shadow Brows crea un efecto sombreado suave, similar al maquillaje en polvo para cejas. Mi técnica Nano Strokes utiliza una herramienta manual Tebori para crear trazos individuales que parecen vellos.' },
       { q: '¿Mis cejas quedarán demasiado marcadas?', a: 'Shadow Brows puede ser suave y sutil. Personalizo la forma, el color y la intensidad del sombreado según tus rasgos y preferencias.' },
       { q: '¿Cómo eliges la forma y el color?', a: 'Evalúo tus cejas naturales y rasgos faciales, y hablamos sobre la forma y el color antes del tratamiento.' },
+      { q: '¿Dónde se hace el Shadow Brows?', a: 'En Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, en el Southside de Brisbane, cerca de Coorparoo, Annerley, Stones Corner, Holland Park, Camp Hill y Tarragindi. Puedes reservar online en cualquier momento.' },
     ],
   },
 };
