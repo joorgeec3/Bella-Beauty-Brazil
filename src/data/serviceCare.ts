@@ -305,6 +305,24 @@ const browLaminationFaqs: CareByLanguage = {
   },
 };
 
+const browSculptTintFaqs: CareByLanguage = {
+  en: {
+    faqs: [
+      ['Where can I get Brow Sculpt & Tint near Coorparoo or Stones Corner?', 'At Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, on Brisbane’s Southside, a short drive from Coorparoo, Stones Corner, Annerley, Holland Park, Camp Hill and Tarragindi. Every brow appointment is done personally by Livia, and you can book online at any time.'],
+    ],
+  },
+  pt: {
+    faqs: [
+      ['Onde fazer Brow Sculpt & Tint perto de Coorparoo ou Stones Corner?', 'Na Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, na região Southside de Brisbane, perto de Coorparoo, Stones Corner, Annerley, Holland Park, Camp Hill e Tarragindi. Todo atendimento de sobrancelhas é feito pessoalmente pela Livia, e você pode agendar online a qualquer momento.'],
+    ],
+  },
+  es: {
+    faqs: [
+      ['¿Dónde hacer Brow Sculpt & Tint cerca de Coorparoo o Stones Corner?', 'En Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, en el Southside de Brisbane, cerca de Coorparoo, Stones Corner, Annerley, Holland Park, Camp Hill y Tarragindi. Cada cita de cejas la realiza personalmente Livia, y puedes reservar online en cualquier momento.'],
+    ],
+  },
+};
+
 const skinChoiceFaq: Record<Language, [string, string]> = {
   en: ['Which skin treatment should I choose?', 'For a glow before an event: Dermaplaning or Facial Spa. For long-term results on texture, fine lines or scarring: Microneedling. For everything in one visit: the Deluxe Facial. Not sure? Message us on WhatsApp.'],
   pt: ['Qual tratamento de pele devo escolher?', 'Para um brilho antes de um evento: Dermaplaning ou Facial Spa. Para resultados a longo prazo em textura, linhas finas ou cicatrizes: Microneedling. Para tudo em uma só visita: Deluxe Facial. Na dúvida, fale conosco pelo WhatsApp.'],
@@ -509,6 +527,7 @@ export const SERVICE_CARE: Partial<Record<string, CareByLanguage>> = {
   'wet-look-lashes': withExtension('wet'),
   'lash-extension-removal': removalCare,
   'brow-lamination': browLaminationFaqs,
+  'brow-sculpt-tint': browSculptTintFaqs,
   dermaplaning: dermaplaningCare,
   microneedling: microneedlingCare,
   'deluxe-facial': deluxeCare,
