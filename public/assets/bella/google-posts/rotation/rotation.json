@@ -1,0 +1,67 @@
+{
+  "note": "Daily Google post rotation for Bella Beauty Brazil, requested by Livia on 29 Dec 2026: post every day, focus Brow Lamination + Lash Lift, then Microblend, then Teeth Whitening. Daily slot by Brisbane date: days since 2026-12-30 mod 4 -> slot_order index. Within a pool, post the item never posted first, otherwise the one whose latest successful post is oldest (ties: listed order). Black Friday posts are never reposted.",
+  "booking_url": "https://bookings.gettimely.com/bellabrazil/bb/book",
+  "start_date": "2026-12-30",
+  "slot_order": [
+    "lamination_lash_lift",
+    "microblend",
+    "lamination_lash_lift",
+    "teeth_whitening"
+  ],
+  "pools": {
+    "lamination_lash_lift": [
+      {
+        "id": "05-brow-lamination-lash-lift",
+        "service": "Brow Lamination + Lash Lift",
+        "photo_url": "https://bellabeautybrazil.com.au/assets/bella/google-posts/2026-12/05-brow-lamination-lash-lift.jpg",
+        "summary": "Same eye. Same girl. Just Bella Beauty Brazil ✨ Brow Lamination + Lash Lift\n\nOn the left: her natural brows and lashes. On the right: brushed-up, defined brows and lashes lifted from the root, opening up her eyes. Her own hair, no extensions, no makeup needed.\n\nBoth treatments last around 6 to 8 weeks, so you can skip the brow gel and the lash curler through summer, the beach and the holidays.\n\n⭐ 128 five-star Google reviews · 9 years of experience\n\nStart the new year with your face already done. Brisbane Southside, close to Coorparoo, Annerley and Camp Hill, and from 19 January in our brand-new studio at Stones Corner Village.\n\nSpots are limited. Tap Book now."
+      },
+      {
+        "id": "06-brow-lamination-lash-lift",
+        "service": "Brow Lamination + Lash Lift",
+        "photo_url": "https://bellabeautybrazil.com.au/assets/bella/google-posts/2026-12/06-brow-lamination-lash-lift.jpg",
+        "summary": "This is what 'wake up ready' looks like ✨ Brow Lamination + Lash Lift\n\nBold, brushed-up brows and lifted, curled lashes on a real Bella Beauty Brazil client. No extensions, no mascara, no brow pencil. Just her own hair, styled to last around 6 to 8 weeks.\n\nBusy mornings, gym, beach, school runs: your brows and lashes stay done.\n\n⭐ 128 five-star Google reviews\n⭐ 9 years of experience with Livia\n\nWe're opening our brand-new studio at Stones Corner Village on 19 January, close to Greenslopes, Coorparoo, Annerley and Holland Park. Be one of the first clients in the new space.\n\nTap Book now to secure your opening-week spot."
+      },
+      {
+        "id": "brow-tint-lash-lift",
+        "service": "Brow Tint + Lash Lift",
+        "photo_url": "https://bellabeautybrazil.com.au/assets/bella/google-posts/brow-tint-lash-lift-2026-12.jpg",
+        "summary": "Wake up with your brows AND lashes already done ✨\n\nBrow Tint + Lash Lift: one appointment, no mascara, no brow pencil. Defined, fuller-looking brows and lifted, curled lashes that open up your eyes. Your lash lift lasts 6 to 8 weeks.\n\nThis is a real Bella Beauty Brazil client: her own brows and her own lashes, no extensions.\n\n⭐ 128 five-star Google reviews\n⭐ 9 years of experience with Livia\n\nSummer, holidays, beach days: let your face be done before you even get out of bed.\n\nFind us on Brisbane's Southside, and from 19 January in our brand-new studio at Stones Corner Village.\n\nJanuary spots are limited. Tap Book now to secure yours."
+      },
+      {
+        "id": "02-brow-lamination-lash-lift",
+        "service": "Brow Lamination + Lash Lift",
+        "photo_url": "https://bellabeautybrazil.com.au/assets/bella/google-posts/2026-12/02-brow-lamination-lash-lift.jpg",
+        "summary": "Look at that before and after 😍 Brow Lamination + Lash Lift\n\nThin, flat brows and straight lashes became full, brushed-up brows and lifted, curled lashes, all from her own natural hair. No extensions, no daily mascara, no brow gel.\n\nBrow Lamination sets your brow hairs in place for a fluffy, groomed look that lasts 6 to 8 weeks. Lash Lift curls your natural lashes from the root for 6 to 8 weeks. Together they are our most-loved combo.\n\n⭐ 128 five-star Google reviews\n\nWant to start 2027 looking like this? Book before the year ends in Greenslopes, minutes from Coorparoo, Annerley and Holland Park. Tap Book now."
+      }
+    ],
+    "microblend": [
+      {
+        "id": "04-microblend-brows",
+        "service": "Cosmetic Tattoo Brows (Microblend)",
+        "photo_url": "https://bellabeautybrazil.com.au/assets/bella/google-posts/2026-12/04-microblend-brows.jpg",
+        "summary": "New year, new brows 🤎 Cosmetic Tattoo Brows\n\nFrom thin, faded brows to a full, symmetrical shape that frames her face. Livia combines fine hair strokes with soft shading, designed around your bone structure, skin and natural brow.\n\nYou approve the shape before any pigment goes in, and your touch-up at 28 to 45 days perfects the final result. Have an old brow tattoo? Send us clear photos first so Livia can assess it.\n\n⭐ 128 five-star Google reviews · 9 years of experience\n\nOur brand-new studio opens 19 January at Stones Corner Village on Brisbane's Southside. Cosmetic tattoo spots for the opening weeks are limited. Tap Book to secure yours."
+      },
+      {
+        "id": "01-microblend-brows",
+        "service": "Cosmetic Tattoo Brows (Microblend)",
+        "photo_url": "https://bellabeautybrazil.com.au/assets/bella/google-posts/2026-12/01-microblend-brows.jpg",
+        "summary": "Stop drawing your brows every morning. Cosmetic Tattoo Brows ✨\n\nThis client went from sparse, uneven brows to a full, defined shape that suits her face. Livia blends fine, hand-drawn hair strokes with soft shading for brows that look natural up close and polished from afar.\n\nEvery appointment starts with a consultation and personalised brow mapping, so you see and approve the shape before any pigment. A touch-up at 28 to 45 days perfects the result.\n\n⭐ 128 five-star Google reviews · 9 years of experience\n\nImagine waking up every day of 2027 with your brows already done. Book your consultation now. Bella Beauty Brazil, Brisbane Southside, and from 19 January in our new studio at Stones Corner Village."
+      }
+    ],
+    "teeth_whitening": [
+      {
+        "id": "tw-01-before-after",
+        "service": "Teeth Whitening",
+        "photo_url": "https://bellabeautybrazil.com.au/assets/bella/google-posts/rotation/teeth-whitening-01.jpg",
+        "summary": "Brighter smile, real result 😁 Teeth Whitening\n\nSame smile, visibly brighter. This real Bella Beauty Brazil client had a cosmetic teeth whitening session and left with a fresher, brighter smile, just in time for summer photos.\n\nBefore your treatment we talk about your goals and check your suitability, and you get aftercare guidance to help your result last. Results vary depending on your starting shade and the type of discolouration. Whitening does not change the colour of crowns, veneers or fillings.\n\nBrisbane Southside, close to Greenslopes, Coorparoo and Stones Corner, and from 19 January in our brand-new studio at Stones Corner Village.\n\nTap Book to brighten your smile."
+      },
+      {
+        "id": "tw-02-angles",
+        "service": "Teeth Whitening",
+        "photo_url": "https://bellabeautybrazil.com.au/assets/bella/google-posts/rotation/teeth-whitening-02.jpg",
+        "summary": "Your smile, brighter from every angle ✨ Teeth Whitening\n\nWeddings, birthdays, a fresh start to the year: a brighter smile makes a difference in every photo. Our cosmetic teeth whitening treatment is designed to lighten the shade of your natural teeth, and this real client's photos show her smile from every angle.\n\nWe start by discussing your goals and checking your suitability, then give you aftercare guidance to help you keep your result. Results vary depending on your starting shade and the type of discolouration. Whitening does not change the colour of crowns, veneers or fillings.\n\nBella Beauty Brazil on Brisbane's Southside, and from 19 January in our brand-new studio at Stones Corner Village, close to Greenslopes, Coorparoo and Woolloongabba.\n\nTap Book to brighten your smile."
+      }
+    ]
+  }
+}
