@@ -41,7 +41,7 @@ const lashLiftCare: CareByLanguage = {
       ['What’s the difference between a lash lift and extensions?', 'A lash lift curls your own lashes (with tint if you choose Lash Lift & Tint), with no added lashes and no infills. Extensions add individual lashes for more length and volume and need infills every 2–3 weeks.'],
       ['Does a lash lift hurt?', 'No. You relax with your eyes closed for the whole appointment. Some clients feel a light tingle from the solution, but it should never sting; tell me straight away if anything feels uncomfortable.'],
       ['How long does the appointment take?', 'Lash Lift & Tint takes about 1 hour 10 minutes, and Lash Lift only about 40 minutes. Lash Lift & Brow Lamination together takes about 1 hour 30 minutes.'],
-      ['Where are you located?', 'Bella Beauty Brazil is at Suite 3, 412 Logan Road, Greenslopes, on Brisbane’s Southside, a few minutes from Coorparoo, Stones Corner, Annerley, Holland Park and Camp Hill.'],
+      ['Where are you located?', 'Bella Beauty Brazil is at Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, on Brisbane’s Southside, a few minutes from Coorparoo, Greenslopes, Annerley, Holland Park and Camp Hill.'],
     ],
   },
   pt: {
@@ -65,7 +65,7 @@ const lashLiftCare: CareByLanguage = {
       ['Qual a diferença entre lash lift e extensão?', 'O lash lift curva os seus próprios cílios (e tinge, no Lash Lift & Tint), sem fios adicionais e sem manutenção. A extensão adiciona fios para mais comprimento e volume e precisa de manutenção a cada 2–3 semanas.'],
       ['O lash lift dói?', 'Não. Você relaxa de olhos fechados durante todo o atendimento. Algumas clientes sentem um leve formigamento, mas nunca deve arder; me avise na hora se sentir qualquer desconforto.'],
       ['Quanto tempo leva o atendimento?', 'Lash Lift & Tint leva cerca de 1 hora e 10 minutos, e o Lash Lift só, cerca de 40 minutos. Lash Lift & Brow Lamination juntos levam cerca de 1 hora e 30 minutos.'],
-      ['Onde fica o estúdio?', 'A Bella Beauty Brazil fica na Suite 3, 412 Logan Road, Greenslopes, na zona sul de Brisbane, a poucos minutos de Coorparoo, Stones Corner, Annerley, Holland Park e Camp Hill.'],
+      ['Onde fica o estúdio?', 'A Bella Beauty Brazil fica no Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, na zona sul de Brisbane, a poucos minutos de Coorparoo, Greenslopes, Annerley, Holland Park e Camp Hill.'],
     ],
   },
   es: {
@@ -89,7 +89,7 @@ const lashLiftCare: CareByLanguage = {
       ['¿Qué diferencia hay entre lifting y extensiones?', 'El lifting riza tus propias pestañas (y las tiñe, en Lash Lift & Tint), sin pestañas añadidas ni mantenimiento. Las extensiones añaden pestañas para más largo y volumen y necesitan mantenimiento cada 2–3 semanas.'],
       ['¿Duele el lifting de pestañas?', 'No. Te relajas con los ojos cerrados durante toda la cita. Algunas clientas sienten un leve hormigueo, pero nunca debe arder; avísame enseguida si sientes alguna molestia.'],
       ['¿Cuánto dura la cita?', 'Lash Lift & Tint dura unos 70 minutos y Lash Lift solo unos 40 minutos. Lash Lift y Brow Lamination juntos duran unos 90 minutos.'],
-      ['¿Dónde están ubicados?', 'Bella Beauty Brazil está en Suite 3, 412 Logan Road, Greenslopes, en la zona sur de Brisbane, a pocos minutos de Coorparoo, Stones Corner, Annerley, Holland Park y Camp Hill.'],
+      ['¿Dónde están ubicados?', 'Bella Beauty Brazil está en Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, en la zona sur de Brisbane, a pocos minutos de Coorparoo, Greenslopes, Annerley, Holland Park y Camp Hill.'],
     ],
   },
 };
@@ -284,7 +284,7 @@ const browLaminationFaqs: CareByLanguage = {
       ['Do I need a patch test?', 'Yes, if it’s your first time having lamination or tint with us. It’s done at least 48 hours before your appointment. Message us on WhatsApp to arrange it.'],
       ['Can I have it with a lash lift?', 'Yes. Many clients book Brow Lamination and Lash Lift & Tint together for a fresh, low-maintenance look.'],
       ['Will it work on very sparse brows?', 'Lamination repositions the hairs you already have, so it works best when there is enough hair to work with. For very sparse brows, ask about Exos Hair Brows or Nano Strokes.'],
-      ['Where are you, and is it close to Coorparoo or Annerley?', 'Bella Beauty Brazil is at Suite 3, 412 Logan Road, Greenslopes, on Brisbane’s Southside, a short drive from Coorparoo, Annerley, Stones Corner, Holland Park and Camp Hill. You can book Brow Lamination online at any time.'],
+      ['Where are you, and is it close to Coorparoo or Annerley?', 'Bella Beauty Brazil is at Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, on Brisbane’s Southside, a short drive from Coorparoo, Annerley, Greenslopes, Holland Park and Camp Hill. You can book Brow Lamination online at any time.'],
     ],
   },
   pt: {
@@ -308,17 +308,17 @@ const browLaminationFaqs: CareByLanguage = {
 const browSculptTintFaqs: CareByLanguage = {
   en: {
     faqs: [
-      ['Where can I get Brow Sculpt & Tint near Coorparoo or Stones Corner?', 'At Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, on Brisbane’s Southside, a short drive from Coorparoo, Stones Corner, Annerley, Holland Park, Camp Hill and Tarragindi. Every brow appointment is done personally by Livia, and you can book online at any time.'],
+      ['Where can I get Brow Sculpt & Tint near Coorparoo or Greenslopes?', 'At Bella Beauty Brazil, Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, on Brisbane’s Southside, a short drive from Coorparoo, Greenslopes, Annerley, Holland Park, Camp Hill and Tarragindi. Every brow appointment is done personally by Livia, and you can book online at any time.'],
     ],
   },
   pt: {
     faqs: [
-      ['Onde fazer Brow Sculpt & Tint perto de Coorparoo ou Stones Corner?', 'Na Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, na região Southside de Brisbane, perto de Coorparoo, Stones Corner, Annerley, Holland Park, Camp Hill e Tarragindi. Todo atendimento de sobrancelhas é feito pessoalmente pela Livia, e você pode agendar online a qualquer momento.'],
+      ['Onde fazer Brow Sculpt & Tint perto de Coorparoo ou Greenslopes?', 'Na Bella Beauty Brazil, Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, na região Southside de Brisbane, perto de Coorparoo, Greenslopes, Annerley, Holland Park, Camp Hill e Tarragindi. Todo atendimento de sobrancelhas é feito pessoalmente pela Livia, e você pode agendar online a qualquer momento.'],
     ],
   },
   es: {
     faqs: [
-      ['¿Dónde hacer Brow Sculpt & Tint cerca de Coorparoo o Stones Corner?', 'En Bella Beauty Brazil, Suite 3, 412 Logan Road, Greenslopes, en el Southside de Brisbane, cerca de Coorparoo, Stones Corner, Annerley, Holland Park, Camp Hill y Tarragindi. Cada cita de cejas la realiza personalmente Livia, y puedes reservar online en cualquier momento.'],
+      ['¿Dónde hacer Brow Sculpt & Tint cerca de Coorparoo o Greenslopes?', 'En Bella Beauty Brazil, Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, en el Southside de Brisbane, cerca de Coorparoo, Greenslopes, Annerley, Holland Park, Camp Hill y Tarragindi. Cada cita de cejas la realiza personalmente Livia, y puedes reservar online en cualquier momento.'],
     ],
   },
 };

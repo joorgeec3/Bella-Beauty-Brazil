@@ -110,7 +110,7 @@ export const StoreView: React.FC<StoreViewProps> = () => {
         <div className="relative max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 py-10 sm:py-16 text-center">
           <p className="font-montserrat text-[10px] sm:text-xs uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#efb7c8] font-bold">Bella Beauty Brazil Academy</p>
           <h1 className="font-raleway text-4xl leading-tight sm:text-5xl font-normal mt-3">Beauty Courses<span className="block text-[#efb7c8] italic text-2xl sm:text-4xl mt-1">with Livia Rego</span></h1>
-          <p className="font-montserrat text-sm sm:text-base leading-relaxed text-[#f2e4e8] max-w-xl mx-auto mt-4">One-to-one, hands-on training in Greenslopes, Brisbane.<br className="hidden sm:block" /> Real models, step-by-step guidance and support after the course.</p>
+          <p className="font-montserrat text-sm sm:text-base leading-relaxed text-[#f2e4e8] max-w-xl mx-auto mt-4">One-to-one, hands-on training in Stones Corner, Brisbane.<br className="hidden sm:block" /> Real models, step-by-step guidance and support after the course.</p>
           <div className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 max-w-sm sm:max-w-none mx-auto">
             <a href="#nano-strokes-course" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#efb7c8] hover:bg-white px-6 py-3.5 font-montserrat text-xs uppercase tracking-wider font-bold text-[#5b3239] transition-colors">
               <GraduationCap className="w-4 h-4" aria-hidden="true" />Nano Strokes Course<ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -142,7 +142,7 @@ export const StoreView: React.FC<StoreViewProps> = () => {
             <p className="font-montserrat text-base leading-relaxed text-[#4c3b42] mt-4">Manual cosmetic tattooing with the Tebori tool. In three days of one-to-one training with Livia, you’ll learn to create fine, realistic, hair-like brow strokes that follow the natural movement of each client’s brows.</p>
             <p className="font-montserrat text-sm leading-relaxed text-[#4c3b42] mt-3">You start on synthetic skin, watch Livia perform a full treatment, and finish by doing your own supervised treatment on a real model. You leave with a professional kit, a manual, a certificate and six months of support.</p>
             <div className="flex flex-wrap gap-2 mt-5">
-              <Fact>3 days</Fact><Fact>One-to-one</Fact><Fact>In person · Greenslopes</Fact><Fact>Limited dates · check availability</Fact>
+              <Fact>3 days</Fact><Fact>One-to-one</Fact><Fact>In person · Stones Corner</Fact><Fact>Limited dates · check availability</Fact>
             </div>
             <h3 className="font-raleway text-lg font-semibold text-[#5b3239] mt-7">What you’ll learn</h3>
             <ul className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-3">

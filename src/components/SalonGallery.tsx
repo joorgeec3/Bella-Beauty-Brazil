@@ -6,7 +6,7 @@ import { GalleryLightbox } from './GalleryLightbox';
 
 // Photographs supplied by Bella Beauty Brazil; original file names begin with SALAO.
 const salonPhotos = [
-  { image: siteImages.client.salonBrandWall, alt: 'Bella Beauty Brazil salon brand wall in Greenslopes', caption: 'Our studio' },
+  { image: siteImages.client.salonBrandWall, alt: 'Bella Beauty Brazil salon brand wall', caption: 'Our studio' },
   { image: siteImages.client.salonDetails, alt: 'Bella Beauty Brazil welcome area and salon decor', caption: 'Thoughtful details' },
   { image: siteImages.client.salonConsultation, alt: 'Client consultation and appointment preparation at Bella Beauty Brazil', caption: 'Personal attention' },
   { image: siteImages.client.salonExperience, alt: 'A client enjoying a visit to Bella Beauty Brazil', caption: 'Your beauty experience' },
@@ -16,9 +16,9 @@ const salonPhotos = [
 export const SalonGallery: React.FC<{ language: Language }> = ({ language }) => {
   const [selected, setSelected] = useState<number | null>(null);
   const content = {
-    en: { eyebrow: 'A look inside', title: 'Inside the Salon', description: 'Explore our welcoming beauty studio in Greenslopes, Brisbane, where every detail is designed for your comfort.', location: 'Greenslopes · Brisbane', open: 'View salon photo' },
-    pt: { eyebrow: 'Conheça nosso espaço', title: 'Nosso Salão', description: 'Conheça o espaço acolhedor da Bella Beauty Brazil em Greenslopes, Brisbane. Um ambiente pensado para seu conforto.', location: 'Greenslopes · Brisbane', open: 'Ampliar foto do salão' },
-    es: { eyebrow: 'Conoce nuestro espacio', title: 'Nuestro Salón', description: 'Descubre nuestro acogedor estudio de belleza en Greenslopes, Brisbane, diseñado para tu comodidad.', location: 'Greenslopes · Brisbane', open: 'Ampliar foto del salón' },
+    en: { eyebrow: 'A look inside', title: 'Inside the Salon', description: 'Explore our welcoming beauty studio in Brisbane, where every detail is designed for your comfort.', location: 'Brisbane Southside', open: 'View salon photo' },
+    pt: { eyebrow: 'Conheça nosso espaço', title: 'Nosso Salão', description: 'Conheça o espaço acolhedor da Bella Beauty Brazil em Stones Corner, Brisbane. Um ambiente pensado para seu conforto.', location: 'Brisbane Southside', open: 'Ampliar foto do salão' },
+    es: { eyebrow: 'Conoce nuestro espacio', title: 'Nuestro Salón', description: 'Descubre nuestro acogedor estudio de belleza en Stones Corner, Brisbane, diseñado para tu comodidad.', location: 'Brisbane Southside', open: 'Ampliar foto del salón' },
   }[language];
 
   return (

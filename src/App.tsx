@@ -111,24 +111,24 @@ export default function App() {
   React.useEffect(() => {
     const metadata: Record<string, { title: string; description: string }> = {
       home: {
-        title: 'Brows, Lashes & Cosmetic Tattooing in Greenslopes, Brisbane | Bella Beauty Brazil',
-        description: 'Bella Beauty Brazil by Livia Rego offers cosmetic tattooing (microblading with Nano Strokes, Shadow Brows and Lip Blush), lash lift, brow lamination, brows, skin treatments and professional courses in Greenslopes, Brisbane Southside.',
+        title: 'Brows, Lashes & Cosmetic Tattooing in Stones Corner, Brisbane | Bella Beauty Brazil',
+        description: 'Bella Beauty Brazil by Livia Rego offers cosmetic tattooing (microblading with Nano Strokes, Shadow Brows and Lip Blush), lash lift, brow lamination, brows, skin treatments and professional courses in Stones Corner, Brisbane Southside.',
       },
       about: {
-        title: 'Meet Livia | Bella Beauty Brazil in Greenslopes',
-        description: 'Meet Livia Rego and learn about Bella Beauty Brazil, a beauty studio at Suite 3, 412 Logan Road, Greenslopes, Brisbane.',
+        title: 'Meet Livia | Bella Beauty Brazil in Stones Corner',
+        description: 'Meet Livia Rego and learn about Bella Beauty Brazil, a beauty studio at Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, Brisbane.',
       },
       services: {
-        title: 'Beauty Treatments in Greenslopes, Brisbane | Bella Beauty Brazil',
-        description: 'Personalised beauty treatments in Greenslopes, Brisbane. Explore brows, lashes, cosmetic tattooing and skin treatments, with care tailored to you.',
+        title: 'Beauty Treatments in Stones Corner, Brisbane | Bella Beauty Brazil',
+        description: 'Personalised beauty treatments in Stones Corner, Brisbane. Explore brows, lashes, cosmetic tattooing and skin treatments, with care tailored to you.',
       },
       locations: {
-        title: 'Location & Opening Hours | Bella Beauty Brazil Greenslopes',
-        description: 'Find Bella Beauty Brazil at Suite 3, 412 Logan Road, Greenslopes, with confirmed opening hours, Google Maps and directions.',
+        title: 'Location & Opening Hours | Bella Beauty Brazil Stones Corner',
+        description: 'Find Bella Beauty Brazil at Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, with confirmed opening hours, Google Maps and directions.',
       },
       contact: {
         title: 'Contact & Book | Bella Beauty Brazil Brisbane',
-        description: 'Contact Bella Beauty Brazil and book online. Located in Greenslopes, Brisbane Southside.',
+        description: 'Contact Bella Beauty Brazil and book online. Located in Stones Corner, Brisbane Southside.',
       },
       store: {
         title: 'Beauty Courses | Bella Beauty Brazil Professional Training',
@@ -138,32 +138,32 @@ export default function App() {
         title: 'Beauty Courses | Bella Beauty Brazil Professional Training',
         description: 'View Bella Beauty Brazil one-to-one professional beauty courses, confirmed durations and prices in AUD.',
       },
-      'not-found': { title: 'Page Not Found | Bella Beauty Brazil', description: 'The requested page could not be found. Browse Bella Beauty Brazil treatments and courses in Greenslopes.' },
+      'not-found': { title: 'Page Not Found | Bella Beauty Brazil', description: 'The requested page could not be found. Browse Bella Beauty Brazil treatments and courses in Stones Corner.' },
       'service-category': {
-        title: 'Beauty Treatments | Bella Beauty Brazil Greenslopes',
+        title: 'Beauty Treatments | Bella Beauty Brazil Stones Corner',
         description: 'Discover Bella Beauty Brazil treatments, real photos, videos, information, prices and booking in one place.',
       },
       'service-detail': {
-        title: 'Beauty Treatment | Bella Beauty Brazil Greenslopes',
-        description: 'Explore a Bella Beauty Brazil treatment with prices, preparation guidance, FAQs and online booking in Greenslopes, Brisbane.',
+        title: 'Beauty Treatment | Bella Beauty Brazil Stones Corner',
+        description: 'Explore a Bella Beauty Brazil treatment with prices, preparation guidance, FAQs and online booking in Stones Corner, Brisbane.',
       },
     };
     // Keep browser-updated tags aligned with the static PT/ES HTML and sitemap.
     const localizedMetadata: Record<'pt' | 'es', Record<string, { title: string; description: string }>> = {
       pt: {
-        home: { title: 'Beleza e formação profissional em Greenslopes | Bella Beauty Brazil', description: 'Sobrancelhas, cílios, tatuagem cosmética, tratamentos de pele e depilação com Livia Rego em Greenslopes, Brisbane.' },
-        about: { title: 'Conheça Livia Rego | Bella Beauty Brazil', description: 'Conheça Livia Rego e a Bella Beauty Brazil, estúdio de beleza em Greenslopes, Brisbane.' },
-        services: { title: 'Tratamentos de beleza em Greenslopes | Bella Beauty Brazil', description: 'Descubra serviços de sobrancelhas, cílios, tatuagem cosmética e tratamentos de pele em Greenslopes, Brisbane.' },
-        locations: { title: 'Localização e horários | Bella Beauty Brazil', description: 'Visite a Bella Beauty Brazil na Suite 3, 412 Logan Road, Greenslopes QLD 4120.' },
-        contact: { title: 'Contato e agendamentos | Bella Beauty Brazil', description: 'Entre em contato com a Bella Beauty Brazil e agende online em Greenslopes, Brisbane.' },
+        home: { title: 'Beleza e formação profissional em Stones Corner | Bella Beauty Brazil', description: 'Sobrancelhas, cílios, tatuagem cosmética, tratamentos de pele e depilação com Livia Rego em Stones Corner, Brisbane.' },
+        about: { title: 'Conheça Livia Rego | Bella Beauty Brazil', description: 'Conheça Livia Rego e a Bella Beauty Brazil, estúdio de beleza em Stones Corner, Brisbane.' },
+        services: { title: 'Tratamentos de beleza em Stones Corner | Bella Beauty Brazil', description: 'Descubra serviços de sobrancelhas, cílios, tatuagem cosmética e tratamentos de pele em Stones Corner, Brisbane.' },
+        locations: { title: 'Localização e horários | Bella Beauty Brazil', description: 'Visite a Bella Beauty Brazil no Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner QLD 4120.' },
+        contact: { title: 'Contato e agendamentos | Bella Beauty Brazil', description: 'Entre em contato com a Bella Beauty Brazil e agende online em Stones Corner, Brisbane.' },
         store: { title: 'Cursos profissionais de beleza | Bella Beauty Brazil', description: 'Formação profissional individual e programa Professional Eyebrow Design com Livia Rego em Brisbane.' },
       },
       es: {
-        home: { title: 'Belleza y formación profesional en Greenslopes | Bella Beauty Brazil', description: 'Tratamientos de cejas, pestañas, tatuaje cosmético, piel y depilación con Livia Rego en Greenslopes, Brisbane.' },
-        about: { title: 'Conoce a Livia Rego | Bella Beauty Brazil', description: 'Conoce a Livia Rego y Bella Beauty Brazil, estudio de belleza en Greenslopes, Brisbane.' },
-        services: { title: 'Tratamientos de belleza en Greenslopes | Bella Beauty Brazil', description: 'Descubre tratamientos de cejas, pestañas, tatuaje cosmético y cuidado de la piel en Greenslopes, Brisbane.' },
-        locations: { title: 'Ubicación y horarios | Bella Beauty Brazil', description: 'Visita Bella Beauty Brazil en Suite 3, 412 Logan Road, Greenslopes QLD 4120.' },
-        contact: { title: 'Contacto y reservas | Bella Beauty Brazil', description: 'Contacta con Bella Beauty Brazil y reserva online en Greenslopes, Brisbane.' },
+        home: { title: 'Belleza y formación profesional en Stones Corner | Bella Beauty Brazil', description: 'Tratamientos de cejas, pestañas, tatuaje cosmético, piel y depilación con Livia Rego en Stones Corner, Brisbane.' },
+        about: { title: 'Conoce a Livia Rego | Bella Beauty Brazil', description: 'Conoce a Livia Rego y Bella Beauty Brazil, estudio de belleza en Stones Corner, Brisbane.' },
+        services: { title: 'Tratamientos de belleza en Stones Corner | Bella Beauty Brazil', description: 'Descubre tratamientos de cejas, pestañas, tatuaje cosmético y cuidado de la piel en Stones Corner, Brisbane.' },
+        locations: { title: 'Ubicación y horarios | Bella Beauty Brazil', description: 'Visita Bella Beauty Brazil en Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner QLD 4120.' },
+        contact: { title: 'Contacto y reservas | Bella Beauty Brazil', description: 'Contacta con Bella Beauty Brazil y reserva online en Stones Corner, Brisbane.' },
         store: { title: 'Cursos profesionales de belleza | Bella Beauty Brazil', description: 'Formación personalizada y programa Professional Eyebrow Design con Livia Rego en Brisbane.' },
       },
     };
@@ -172,9 +172,9 @@ export default function App() {
     const activeService = SERVICES.find((item) => item.id === activeServiceId);
     const localizedService = activeService ? getLocalizedService(activeService, language) : undefined;
     const current = currentTab === 'service-detail' && activeServiceId
-      ? { title: (localizedService?.title || 'Beauty Treatment') + ' | Bella Beauty Brazil Greenslopes', description: localizedService?.description || metadata['service-detail'].description }
+      ? { title: (localizedService?.title || 'Beauty Treatment') + ' | Bella Beauty Brazil Stones Corner', description: localizedService?.description || metadata['service-detail'].description }
       : currentTab === 'service-category' && activeServiceId
-      ? { title: `${getServiceGroup(activeServiceId)?.title[language] || 'Beauty Treatments'} | Bella Beauty Brazil Greenslopes`, description: (getServiceGroup(activeServiceId)?.lead[language] || '') + (language === 'pt' ? ' Veja fotos, vídeos, informações e agendamentos em Greenslopes, Brisbane.' : language === 'es' ? ' Mira fotos, vídeos, información y reservas en Greenslopes, Brisbane.' : ' Browse photographs, treatment videos, details, prices and booking in Greenslopes, Brisbane.') }
+      ? { title: `${getServiceGroup(activeServiceId)?.title[language] || 'Beauty Treatments'} | Bella Beauty Brazil Stones Corner`, description: (getServiceGroup(activeServiceId)?.lead[language] || '') + (language === 'pt' ? ' Veja fotos, vídeos, informações e agendamentos em Stones Corner, Brisbane.' : language === 'es' ? ' Mira fotos, vídeos, información y reservas en Stones Corner, Brisbane.' : ' Browse photographs, treatment videos, details, prices and booking in Stones Corner, Brisbane.') }
       : localizedMeta || metadata[currentTab] || metadata.home;
     document.title = current.title;
     document.documentElement.lang = language === 'en' ? 'en-AU' : language === 'pt' ? 'pt-BR' : 'es';
@@ -240,11 +240,11 @@ export default function App() {
           url: `${PUBLIC_SITE_ORIGIN}/`,
           telephone: '+61 402 148 437',
           email: 'livia.anjos14@gmail.com',
-          address: { '@type': 'PostalAddress', streetAddress: 'Suite 3, 412 Logan Road', addressLocality: 'Greenslopes', addressRegion: 'QLD', postalCode: '4120', addressCountry: 'AU' },
+          address: { '@type': 'PostalAddress', streetAddress: 'Shop 19, Stones Corner Village, 405 Logan Road', addressLocality: 'Stones Corner', addressRegion: 'QLD', postalCode: '4120', addressCountry: 'AU' },
           sameAs: ['https://www.instagram.com/bellabeautybrazil/', 'https://bellabrazil.gettimely.com/'],
         },
         { '@type': 'Person', '@id': `${PUBLIC_SITE_ORIGIN}/#livia-rego`, name: 'Livia Rego', worksFor: { '@id': `${PUBLIC_SITE_ORIGIN}/#business` } },
-        ...SERVICES.map((service) => ({ '@type': 'Service', '@id': `${PUBLIC_SITE_ORIGIN}/services/${service.id}#service`, name: service.title, url: `${PUBLIC_SITE_ORIGIN}/services/${service.id}`, provider: { '@id': `${PUBLIC_SITE_ORIGIN}/#business` }, areaServed: ['Greenslopes', 'Brisbane Southside', 'Greater Brisbane'], offers: service.price ? { '@type': 'Offer', priceCurrency: 'AUD', price: service.price, url: 'https://bellabrazil.gettimely.com/' } : undefined })),
+        ...SERVICES.map((service) => ({ '@type': 'Service', '@id': `${PUBLIC_SITE_ORIGIN}/services/${service.id}#service`, name: service.title, url: `${PUBLIC_SITE_ORIGIN}/services/${service.id}`, provider: { '@id': `${PUBLIC_SITE_ORIGIN}/#business` }, areaServed: ['Stones Corner', 'Greenslopes', 'Brisbane Southside', 'Greater Brisbane'], offers: service.price ? { '@type': 'Offer', priceCurrency: 'AUD', price: service.price, url: 'https://bellabrazil.gettimely.com/' } : undefined })),
         { '@type': 'BreadcrumbList', itemListElement: currentTab === 'home' ? [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${PUBLIC_SITE_ORIGIN}/` }] : [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${PUBLIC_SITE_ORIGIN}/` }, { '@type': 'ListItem', position: 2, name: current.title.replace(' | Bella Beauty Brazil', ''), item: canonicalUrl }] },
       ],
     };

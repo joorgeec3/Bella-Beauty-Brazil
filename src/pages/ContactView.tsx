@@ -66,9 +66,9 @@ export const ContactView: React.FC<ContactViewProps> = ({ language }) => {
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-neutral-900 mb-1">Location & Hours (Greenslopes, Brisbane)</h4>
+                  <h4 className="font-bold text-neutral-900 mb-1">Location & Hours (Stones Corner, Brisbane)</h4>
                   <p className="text-xs text-neutral-600 leading-relaxed">
-                    <strong>Greenslopes:</strong> Suite 3, 412 Logan Road, Greenslopes QLD 4120, Australia
+                    <strong>Stones Corner:</strong> Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner QLD 4120, Australia
                   </p>
                 </div>
               </div>
@@ -127,8 +127,8 @@ export const ContactView: React.FC<ContactViewProps> = ({ language }) => {
               </div>
             </div>
             <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-900 shadow-sm">
-              <iframe title="Bella Beauty Brazil map" src="https://www.google.com/maps?q=Suite%203,%20412%20Logan%20Road,%20Greenslopes%20QLD%204120%20Australia&output=embed" className="h-64 w-full border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-              <a href="https://www.google.com/maps/dir/?api=1&destination=Suite+3%2C+412+Logan+Road%2C+Greenslopes+QLD+4120+Australia" target="_blank" rel="noopener noreferrer" className="block bg-[#5b3239] px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-white cursor-pointer">{language === 'en' ? 'Get Directions' : language === 'pt' ? 'Como chegar' : 'Cómo llegar'}</a>
+              <iframe title="Bella Beauty Brazil map" src="https://www.google.com/maps?q=405%20Logan%20Road,%20Stones%20Corner%20QLD%204120%20Australia&output=embed" className="h-64 w-full border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+              <a href="https://www.google.com/maps/dir/?api=1&destination=405+Logan+Road%2C+Stones+Corner+QLD+4120+Australia" target="_blank" rel="noopener noreferrer" className="block bg-[#5b3239] px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-white cursor-pointer">{language === 'en' ? 'Get Directions' : language === 'pt' ? 'Como chegar' : 'Cómo llegar'}</a>
             </div>
           </div>
 

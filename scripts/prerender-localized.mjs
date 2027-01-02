@@ -14,7 +14,7 @@ import { siteImages } from '../src/data/siteImages.ts';
 const languages = ['en'];
 const details = {
   en: {
-    html: 'en-AU', search: 'Beauty treatments in Greenslopes, Brisbane', home: 'Brows, Lashes & Cosmetic Tattooing in Greenslopes, Brisbane',
+    html: 'en-AU', search: 'Beauty treatments in Stones Corner, Brisbane', home: 'Brows, Lashes & Cosmetic Tattooing in Stones Corner, Brisbane',
     intro: 'Personalised brows, lashes, cosmetic tattooing, skin treatments and waxing with Livia Rego.',
     services: 'All treatments', categories: 'Treatment categories', courses: 'Professional courses',
     about: 'About Bella Beauty Brazil', contact: 'Contact', locations: 'Location and opening hours',
@@ -22,13 +22,13 @@ const details = {
     benefits: 'What this treatment offers', suitability: 'Who might this suit?',
     compare: 'Treatment comparison', faq: 'Frequently asked questions', booking: 'Book now', before: 'Before your appointment', after: 'Aftercare', hours: 'Opening hours', closed: 'Sunday: closed', directions: 'Get directions', waxMenu: 'Waxing menu',
     days: { Monday: 'Monday', Tuesday: 'Tuesday', Wednesday: 'Wednesday', Thursday: 'Thursday', Friday: 'Friday', Saturday: 'Saturday' },
-    price: 'Price', duration: 'Duration', studio: 'Our studio in Greenslopes, Brisbane',
+    price: 'Price', duration: 'Duration', studio: 'Our studio in Stones Corner, Brisbane',
     guidance: 'Discuss personal suitability, preparation and aftercare with the studio before booking.',
-    disclaimer: 'Photos from our Greenslopes studio.',
+    disclaimer: 'Photos from our Stones Corner studio.',
     training: 'Explore one-to-one Microblading (Nano Strokes), Lash Lift and Brow Lamination courses with Livia Rego.',
   },
   pt: {
-    html: 'pt-BR', search: 'Tratamentos de beleza em Greenslopes, Brisbane', home: 'Beleza e formação profissional em Greenslopes',
+    html: 'pt-BR', search: 'Tratamentos de beleza em Stones Corner, Brisbane', home: 'Beleza e formação profissional em Stones Corner',
     intro: 'Sobrancelhas, cílios, tatuagem cosmética, tratamentos de pele e depilação com atendimento personalizado de Livia Rego.',
     services: 'Todos os tratamentos', categories: 'Categorias de tratamentos', courses: 'Cursos profissionais',
     about: 'Sobre a Bella Beauty Brazil', contact: 'Contato', locations: 'Localização e horários',
@@ -36,13 +36,13 @@ const details = {
     benefits: 'Benefícios deste atendimento', suitability: 'Para quem é indicado?',
     compare: 'Comparação entre tratamentos', faq: 'Perguntas frequentes', booking: 'Agendar agora', before: 'Antes do atendimento', after: 'Cuidados depois', hours: 'Horário de atendimento', closed: 'Domingo: fechado', directions: 'Como chegar', waxMenu: 'Menu de depilação',
     days: { Monday: 'Segunda-feira', Tuesday: 'Terça-feira', Wednesday: 'Quarta-feira', Thursday: 'Quinta-feira', Friday: 'Sexta-feira', Saturday: 'Sábado' },
-    price: 'Preço', duration: 'Duração', studio: 'Nosso estúdio em Greenslopes, Brisbane',
+    price: 'Preço', duration: 'Duração', studio: 'Nosso estúdio em Stones Corner, Brisbane',
     guidance: 'Consulte o estúdio sobre indicação individual, preparação e cuidados antes de agendar.',
-    disclaimer: 'Fotos do nosso estúdio em Greenslopes.',
+    disclaimer: 'Fotos do nosso estúdio em Stones Corner.',
     training: 'Conheça as formações práticas e o programa Professional Eyebrow Design.',
   },
   es: {
-    html: 'es', search: 'Tratamientos de belleza en Greenslopes, Brisbane', home: 'Belleza y formación profesional en Greenslopes',
+    html: 'es', search: 'Tratamientos de belleza en Stones Corner, Brisbane', home: 'Belleza y formación profesional en Stones Corner',
     intro: 'Cejas, pestañas, tatuaje cosmético, cuidado de la piel y depilación con la atención personalizada de Livia Rego.',
     services: 'Todos los tratamientos', categories: 'Categorías de tratamientos', courses: 'Cursos profesionales',
     about: 'Sobre Bella Beauty Brazil', contact: 'Contacto', locations: 'Ubicación y horarios',
@@ -50,9 +50,9 @@ const details = {
     benefits: 'Beneficios del tratamiento', suitability: '¿Para quién es adecuado?',
     compare: 'Comparación de tratamientos', faq: 'Preguntas frecuentes', booking: 'Reservar ahora', before: 'Antes de tu cita', after: 'Cuidados posteriores', hours: 'Horario', closed: 'Domingo: cerrado', directions: 'Cómo llegar', waxMenu: 'Menú de depilación',
     days: { Monday: 'Lunes', Tuesday: 'Martes', Wednesday: 'Miércoles', Thursday: 'Jueves', Friday: 'Viernes', Saturday: 'Sábado' },
-    price: 'Precio', duration: 'Duración', studio: 'Nuestro estudio en Greenslopes, Brisbane',
+    price: 'Precio', duration: 'Duración', studio: 'Nuestro estudio en Stones Corner, Brisbane',
     guidance: 'Consulta al estudio sobre tu situación personal, preparación y cuidados antes de reservar.',
-    disclaimer: 'Fotos de nuestro estudio en Greenslopes.',
+    disclaimer: 'Fotos de nuestro estudio en Stones Corner.',
     training: 'Conoce los cursos prácticos y el programa Professional Eyebrow Design.',
   },
 };
@@ -106,8 +106,9 @@ const navigation = (lang) => '<nav aria-label="Bella Beauty Brazil">' +
   anchor(lang, '/locations', details[lang].locations) +
   anchor(lang, '/contact', details[lang].contact) + '</nav>';
 const languagesNav = () => '';
-const footer = (lang) => '<footer><strong>Bella Beauty Brazil · Greenslopes, Brisbane</strong>' +
-  '<p>Suite 3, 412 Logan Road, Greenslopes QLD 4120, Australia · +61 402 148 437</p>' +
+const footer = (lang) => '<footer><strong>Bella Beauty Brazil · Stones Corner, Brisbane</strong>' +
+  '<p>Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner QLD 4120, Australia · +61 402 148 437</p>' +
+  '<p>New studio, just across the street from our previous one. Open from Friday 15 January 2027.</p>' +
   '<p><a href="' + escapeHtml(BOOKING_URL) + '">' + details[lang].booking + '</a></p></footer>';
 const wrap = (lang, route, inner) => '<main class="bella-seo"><header>' + navigation(lang) +
   languagesNav(route) + '</header>' + inner + footer(lang) + '</main>';
@@ -115,7 +116,7 @@ const wrap = (lang, route, inner) => '<main class="bella-seo"><header>' + naviga
 const hoursList = (lang) => '<h2>' + escapeHtml(details[lang].hours) + '</h2><ul>' +
   OPENING_HOURS.map(([day, hours]) => '<li>' + escapeHtml(details[lang].days[day]) + ': ' + escapeHtml(hours) + '</li>').join('') +
   '<li>' + escapeHtml(details[lang].closed) + '</li></ul>';
-const directions = (lang) => '<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Suite%203%2C%20412%20Logan%20Road%2C%20Greenslopes%20QLD%204120">' +
+const directions = (lang) => '<p><a href="https://www.google.com/maps/search/?api=1&amp;query=405%20Logan%20Road%2C%20Stones%20Corner%20QLD%204120">' +
   escapeHtml(details[lang].directions) + '</a></p>';
 const photosFor = (service) => {
   const gallery = serviceGalleryFor(service.id);
@@ -156,7 +157,7 @@ const servicePage = (service, lang) => {
   const related = others.length ? '<h2>' + escapeHtml(text.related) + '</h2><ul>' +
     others.map((id) => '<li>' + anchor(lang, '/services/' + id, serviceMap.get(id).title) + '</li>').join('') + '</ul>' : '';
   const body = '<article>' + anchor(lang, '/services', text.services) +
-    '<h1>' + escapeHtml(s.title) + ' · Greenslopes</h1><p class="seo-lead">' + escapeHtml(s.description) + '</p>' +
+    '<h1>' + escapeHtml(s.title) + ' · Stones Corner</h1><p class="seo-lead">' + escapeHtml(s.description) + '</p>' +
     '<p>' + escapeHtml(text.studio) + '</p>' +
     (s.price ? '<p><strong>' + text.price + ': A$' + escapeHtml(s.price) + '</strong></p>' : '') +
     (s.duration ? '<p>' + escapeHtml(text.duration) + ': ' + escapeHtml(s.duration) + '</p>' : '') +
@@ -166,24 +167,24 @@ const servicePage = (service, lang) => {
     '@context': 'https://schema.org', '@type': 'Service', name: s.title, description: s.description,
     image: absoluteImage(gallery.photos[0].src), inLanguage: text.html,
     provider: { '@type': 'BeautySalon', name: 'Bella Beauty Brazil', url: origin,
-      telephone: '+61 402 148 437', address: { '@type': 'PostalAddress', streetAddress: 'Suite 3, 412 Logan Road',
-        addressLocality: 'Greenslopes', addressRegion: 'QLD', postalCode: '4120', addressCountry: 'AU' } },
-    areaServed: ['Greenslopes', 'Brisbane', 'Queensland'],
+      telephone: '+61 402 148 437', address: { '@type': 'PostalAddress', streetAddress: 'Shop 19, Stones Corner Village, 405 Logan Road',
+        addressLocality: 'Stones Corner', addressRegion: 'QLD', postalCode: '4120', addressCountry: 'AU' } },
+    areaServed: ['Stones Corner', 'Greenslopes', 'Brisbane', 'Queensland'],
     offers: s.price ? { '@type': 'Offer', price: s.price, priceCurrency: 'AUD', url: BOOKING_URL } : undefined,
   };
-  return { body, title: s.title + ' | Bella Beauty Brazil Greenslopes', description: s.description,
+  return { body, title: s.title + ' | Bella Beauty Brazil Stones Corner', description: s.description,
     image: gallery.photos[0].src, schema };
 };
 const categoryPage = (group, lang) => {
   const text = details[lang], services = group.serviceIds.map((id) => serviceMap.get(id)).filter(Boolean);
-  const body = '<section><h1>' + escapeHtml(group.title[lang]) + ' · Greenslopes</h1>' +
+  const body = '<section><h1>' + escapeHtml(group.title[lang]) + ' · Stones Corner</h1>' +
     '<p class="seo-lead">' + escapeHtml(group.lead[lang]) + '</p><div class="seo-grid">' +
     services.map((s) => serviceCard(s, lang)).join('') + '</div>' +
     (group.id === 'waxing' ? '<h2>' + escapeHtml(text.waxMenu) + '</h2>' +
       APPROVED_SERVICE_CATALOG.filter((c) => c.id.endsWith('waxing')).map((c) => '<h3>' + escapeHtml(c.title) + '</h3><ul>' +
         c.items.map((item) => '<li>' + escapeHtml(item.name) + ' — A$' + escapeHtml(item.aud) + '</li>').join('') + '</ul>').join('') : '') +
     '</section>';
-  return { title: group.title[lang] + ' | Bella Beauty Brazil Greenslopes', description: group.lead[lang],
+  return { title: group.title[lang] + ' | Bella Beauty Brazil Stones Corner', description: group.lead[lang],
     body, image: photosFor(services[0]).photos[0].src };
 };
 const infoPage = (route, lang) => {
@@ -198,7 +199,7 @@ const infoPage = (route, lang) => {
   if (route === '/') return { title: t.home + ' | Bella Beauty Brazil', description: t.intro,
     image: siteImages.hero.mainBella, body: '<section><h1>' + escapeHtml(t.home) + '</h1>' +
     '<p class="seo-lead">' + escapeHtml(t.intro) + '</p>' +
-    image(siteImages.hero.mainBella, 'Bella Beauty Brazil beauty studio in Greenslopes', true) +
+    image(siteImages.hero.mainBella, 'Bella Beauty Brazil beauty studio in Stones Corner', true) +
     '<h2>' + escapeHtml(t.categories) + '</h2>' + groups +
     '<h2>' + escapeHtml(t.services) + '</h2>' + treatmentCards + '</section>' };
   if (route === '/services') return { title: t.search + ' | Bella Beauty Brazil', description: t.intro,
@@ -222,15 +223,15 @@ const infoPage = (route, lang) => {
   if (route === '/about') return { title: t.about + ' | Bella Beauty Brazil', description: t.intro,
     image: siteImages.aboutMe.liviaFeaturePhoto, body: '<section><h1>' + escapeHtml(t.about) + '</h1>' +
     image(siteImages.aboutMe.liviaFeaturePhoto, 'Livia Rego, Bella Beauty Brazil', true) +
-    '<p class="seo-lead">' + escapeHtml(t.intro) + '</p><p>Livia Rego · Bella Beauty Brazil · Greenslopes, Brisbane.</p></section>' };
+    '<p class="seo-lead">' + escapeHtml(t.intro) + '</p><p>Livia Rego · Bella Beauty Brazil · Stones Corner, Brisbane.</p></section>' };
   if (route === '/locations') return { title: t.locations + ' | Bella Beauty Brazil', description: t.studio,
     image: siteImages.hero.mainBella, body: '<section><h1>' + escapeHtml(t.locations) + '</h1>' +
-    '<p>Suite 3, 412 Logan Road, Greenslopes QLD 4120, Australia.</p>' +
+    '<p>Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner QLD 4120, Australia.</p>' +
     hoursList(lang) + directions(lang) +
     '<a class="seo-action" href="' + escapeHtml(BOOKING_URL) + '">' + escapeHtml(t.booking) + '</a></section>' };
   return { title: t.contact + ' | Bella Beauty Brazil', description: t.studio,
     image: siteImages.hero.mainBella, body: '<section><h1>' + escapeHtml(t.contact) + '</h1>' +
-    '<p>Suite 3, 412 Logan Road, Greenslopes QLD 4120, Australia.</p>' +
+    '<p>Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner QLD 4120, Australia.</p>' +
     '<p><a href="tel:+61402148437">+61 402 148 437</a></p>' +
     '<p><a href="https://wa.me/61402148437">WhatsApp</a> · <a href="https://www.instagram.com/bellabeautybrazil/">Instagram @bellabeautybrazil</a></p>' +
     hoursList(lang) + directions(lang) +

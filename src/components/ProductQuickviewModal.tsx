@@ -78,10 +78,10 @@ export const ProductQuickviewModal: React.FC<ProductQuickviewModalProps> = ({
                 <MapPin className="w-4 h-4 text-[#9a5967] flex-shrink-0 mt-0.5" />
                 <p className="font-montserrat text-xs text-neutral-600">
                   {language === 'en'
-                    ? 'Available and applied exclusively across Bella Beauty Brazilian Beauty clinics in Brisbane (Greenslopes).'
+                    ? 'Available and applied exclusively across Bella Beauty Brazilian Beauty clinics in Brisbane (Stones Corner).'
                     : language === 'pt'
-                    ? 'Disponível e aplicado exclusivamente nas clínicas oficiais da Bella Beauty Brazilian Beauty em Brisbane (Greenslopes).'
-                    : 'Disponible y aplicado exclusivamente en las clínicas oficiales de Bella Beauty Brazilian Beauty in Brisbane (Greenslopes).'}
+                    ? 'Disponível e aplicado exclusivamente nas clínicas oficiais da Bella Beauty Brazilian Beauty em Brisbane (Stones Corner).'
+                    : 'Disponible y aplicado exclusivamente en las clínicas oficiales de Bella Beauty Brazilian Beauty in Brisbane (Stones Corner).'}
                 </p>
               </div>
 

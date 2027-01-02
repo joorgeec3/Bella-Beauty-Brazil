@@ -137,7 +137,7 @@ export const PRODUCTS: Product[] = [
 ];
 
 export const LOCATIONS: LocationItem[] = [{
-  id: 'greenslopes', name: 'Greenslopes', subtitle: 'Bella Beauty Brazil', address: 'Suite 3, 412 Logan Road', city: 'Greenslopes, QLD 4120, Australia', hours: 'Mon 11:30am–5:30pm · Tue 9:15am–7:00pm · Wed 1:30pm–4:00pm · Thu 9:15am–7:30pm · Fri 9:15am–4:00pm · Sat 8:30am–3:30pm', phone: '+61 402 148 437', appointmentUrl: BOOKING_URL, directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Suite+3%2C+412+Logan+Road%2C+Greenslopes+QLD+4120+Australia', description: 'Beauty studio in Greenslopes, Brisbane.'
+  id: 'stones-corner', name: 'Stones Corner', subtitle: 'Bella Beauty Brazil', address: 'Shop 19, Stones Corner Village, 405 Logan Road', city: 'Stones Corner, QLD 4120, Australia', hours: 'Mon 11:30am–5:30pm · Tue 9:15am–7:00pm · Wed 1:30pm–4:00pm · Thu 9:15am–7:30pm · Fri 9:15am–4:00pm · Sat 8:30am–3:30pm', phone: '+61 402 148 437', appointmentUrl: BOOKING_URL, directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=405+Logan+Road%2C+Stones+Corner+QLD+4120+Australia', description: 'Beauty studio in Stones Corner, Brisbane.'
 }];
 
 export const TESTIMONIALS: Testimonial[] = [];

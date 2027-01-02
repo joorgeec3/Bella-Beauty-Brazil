@@ -32,8 +32,8 @@ const copy: Record<Language, {
   helpTitle: string; helpText: string; helpCta: string;
 }> = {
   en: {
-    title: 'Beauty Treatments in Greenslopes, Brisbane',
-    intro: 'Personalised beauty treatments in Greenslopes, Brisbane. Explore brows, lashes, cosmetic tattooing and skin treatments, with care tailored to you.',
+    title: 'Beauty Treatments in Stones Corner, Brisbane',
+    intro: 'Personalised beauty treatments in Stones Corner, Brisbane. Explore brows, lashes, cosmetic tattooing and skin treatments, with care tailored to you.',
     search: 'Search treatments, e.g. microblading or lash lift',
     quick: 'Quick access',
     explore: 'Explore treatments',
@@ -47,8 +47,8 @@ const copy: Record<Language, {
     helpCta: 'See available appointments',
   },
   pt: {
-    title: 'Tratamentos de beleza em Greenslopes, Brisbane',
-    intro: 'Tratamentos de beleza personalizados em Greenslopes, Brisbane. Conheça sobrancelhas, cílios, tatuagem cosmética e tratamentos de pele.',
+    title: 'Tratamentos de beleza em Stones Corner, Brisbane',
+    intro: 'Tratamentos de beleza personalizados em Stones Corner, Brisbane. Conheça sobrancelhas, cílios, tatuagem cosmética e tratamentos de pele.',
     search: 'Buscar tratamentos: microblading, cílios...',
     quick: 'Acesso rápido',
     explore: 'Explore os tratamentos',
@@ -62,8 +62,8 @@ const copy: Record<Language, {
     helpCta: 'Ver horários disponíveis',
   },
   es: {
-    title: 'Tratamientos de belleza en Greenslopes, Brisbane',
-    intro: 'Tratamientos de belleza personalizados en Greenslopes, Brisbane. Descubre cejas, pestañas, tatuaje cosmético y cuidado de la piel.',
+    title: 'Tratamientos de belleza en Stones Corner, Brisbane',
+    intro: 'Tratamientos de belleza personalizados en Stones Corner, Brisbane. Descubre cejas, pestañas, tatuaje cosmético y cuidado de la piel.',
     search: 'Buscar tratamientos: microblading, pestañas...',
     quick: 'Acceso rápido',
     explore: 'Explorar tratamientos',
@@ -148,7 +148,7 @@ export const ServicesView: React.FC<ServicesViewProps> = ({ initialServiceId, on
       <img src={siteImages.editorial.skinPortrait} alt="" aria-hidden="true" className="pointer-events-none absolute left-0 top-0 h-full w-[40%] max-w-[240px] object-cover opacity-20 [mask-image:linear-gradient(to_right,black,transparent)]" />
       <div className="relative z-10">
       <p className="font-montserrat text-[11px] uppercase tracking-[0.22em] text-[#efb7c8] font-bold mb-3">
-        Bella Beauty Brazil · Greenslopes, Brisbane
+        Bella Beauty Brazil · Stones Corner, Brisbane
       </p>
       <h1 className="font-raleway text-3xl sm:text-5xl uppercase font-light tracking-wider">{labels.title}</h1>
       <div className="w-16 h-0.5 bg-[#efb7c8] mx-auto mt-4" />
@@ -272,7 +272,7 @@ export const ServicesView: React.FC<ServicesViewProps> = ({ initialServiceId, on
         <div>
           <h2 className="font-raleway text-2xl sm:text-3xl text-[#5b3239] font-semibold">{labels.helpTitle}</h2>
           <p className="font-montserrat text-sm text-[#675960] leading-relaxed mt-2 max-w-xl">{labels.helpText}</p>
-          <p className="font-montserrat text-xs text-[#675960] flex items-center gap-1 mt-3"><MapPin className="w-3.5 h-3.5" aria-hidden="true" />Greenslopes · Brisbane Southside</p>
+          <p className="font-montserrat text-xs text-[#675960] flex items-center gap-1 mt-3"><MapPin className="w-3.5 h-3.5" aria-hidden="true" />Stones Corner · Brisbane Southside</p>
         </div>
         <a href={BOOKING_URL} 
           className="inline-flex items-center justify-center gap-2 bg-[#5b3239] hover:bg-[#7a4753] text-white uppercase tracking-wide text-xs font-montserrat font-bold rounded-full px-6 py-4 shrink-0 transition-colors">

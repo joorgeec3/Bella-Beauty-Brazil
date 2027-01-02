@@ -329,7 +329,7 @@ export const ServiceDetailView: React.FC<ServiceDetailViewProps> = ({ serviceId,
               </button>
             </>}
           </nav>
-          <p className="text-xs uppercase tracking-widest text-[#efb7c8] mb-3 font-bold">Bella Beauty Brazil · Greenslopes, Brisbane</p>
+          <p className="text-xs uppercase tracking-widest text-[#efb7c8] mb-3 font-bold">Bella Beauty Brazil · Stones Corner, Brisbane</p>
           <div className={`grid grid-cols-1 lg:grid-cols-12 ${base.id === 'nano-strokes' ? 'gap-5 sm:gap-7' : 'gap-10'} items-center`}>
             <div className="lg:col-span-6">
               <h1 className="font-raleway text-3xl sm:text-5xl font-light uppercase tracking-wider leading-tight">{service.title}</h1>
@@ -352,7 +352,7 @@ export const ServiceDetailView: React.FC<ServiceDetailViewProps> = ({ serviceId,
                   {translated(language, 'WhatsApp enquiries', 'Falar pelo WhatsApp', 'Consultar por WhatsApp')}
                 </a>}
                 {hasGalleryPhotos && <a href={`#service-photos-${base.id}`} className="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 text-white text-xs font-bold px-5 py-4 rounded-full transition-colors">{gallery.illustrative ? translated(language, 'View related photos', 'Ver fotos relacionadas', 'Ver fotos relacionadas') : translated(language, 'See real photos', 'Ver fotos reais', 'Ver fotos reales')}<ArrowRight className="w-4 h-4" /></a>}
-                <span className="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-neutral-200"><MapPin className="w-4 h-4 text-[#efb7c8]" /> Greenslopes, QLD 4120</span>
+                <span className="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-neutral-200"><MapPin className="w-4 h-4 text-[#efb7c8]" /> Stones Corner, QLD 4120</span>
               </div>
             </div>
             <div className="lg:col-span-6">
@@ -531,7 +531,7 @@ export const ServiceDetailView: React.FC<ServiceDetailViewProps> = ({ serviceId,
               {service.duration && <div className="flex items-center gap-3 mt-3 text-neutral-200"><Clock className="w-5 h-5" /><span className="font-montserrat text-sm">{service.duration}</span></div>}
               <a href={getServiceBookingUrl(base.id)} className="mt-7 inline-flex w-full items-center justify-center gap-2 bg-[#efb7c8] hover:bg-white text-[#5b3239] text-xs font-bold uppercase tracking-widest px-5 py-4 rounded-full cursor-pointer transition-colors"><Calendar className="w-4 h-4" />{translated(language, 'Book now', 'Agendar agora', 'Reservar ahora')}</a>
               
-              <p className="font-montserrat text-xs text-neutral-300 mt-5 leading-relaxed">{translated(language, 'Bella Beauty Brazil · Suite 3, 412 Logan Road, Greenslopes, QLD 4120.', 'Bella Beauty Brazil · Suite 3, 412 Logan Road, Greenslopes, QLD 4120.', 'Bella Beauty Brazil · Suite 3, 412 Logan Road, Greenslopes, QLD 4120.')}</p>
+              <p className="font-montserrat text-xs text-neutral-300 mt-5 leading-relaxed">{translated(language, 'Bella Beauty Brazil · Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, QLD 4120.', 'Bella Beauty Brazil · Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, QLD 4120.', 'Bella Beauty Brazil · Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, QLD 4120.')}</p>
               <p className="font-montserrat text-xs text-neutral-300 mt-3 leading-relaxed">{translated(language,
                 `${service.title} for clients across Brisbane's Southside: Greenslopes, Coorparoo, Annerley, Stones Corner, Holland Park, Camp Hill, Tarragindi, Mount Gravatt, Carina, Moorooka and Woolloongabba.`,
                 `${service.title} para clientes de toda a zona sul de Brisbane: Greenslopes, Coorparoo, Annerley, Stones Corner, Holland Park, Camp Hill, Tarragindi, Mount Gravatt, Carina, Moorooka e Woolloongabba.`,

@@ -62,7 +62,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenAppointment, l
                     {language === 'en' ? 'Livia Rego & Team' : language === 'pt' ? 'Livia Rego & Equipe' : 'Livia Rego & Equipo'}
                   </h3>
                   <p className="text-xs text-neutral-300 font-montserrat">
-                    Suite 3 · 412 Logan Road
+                    Shop 19, Stones Corner Village · 405 Logan Road
                   </p>
                 </div>
 

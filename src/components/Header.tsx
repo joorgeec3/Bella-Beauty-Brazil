@@ -3,6 +3,7 @@ import { Calendar, Clock, Menu, X, ChevronDown, GraduationCap } from 'lucide-rea
 import { SERVICES, Language } from '../data/siteData';
 import { BrandLogo } from './BrandLogo';
 import { SERVICE_GROUPS } from '../data/serviceGroups';
+import { MoveNotice } from './MoveNotice';
 
 interface HeaderProps {
   currentTab: string;
@@ -99,6 +100,7 @@ export const Header: React.FC<HeaderProps> = ({
         showHeader || mobileMenuOpen ? 'translate-y-0' : '-translate-y-full'
       }`}
     >
+      <MoveNotice />
       {/* Small Top Bar: clinic contact (tablet/desktop) */}
       <div className="hidden sm:block bg-[#ede6df] text-[#5c4943] text-[11px] font-montserrat border-b border-[#e3d8ce] py-1.5 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
@@ -106,10 +108,10 @@ export const Header: React.FC<HeaderProps> = ({
           <div className="hidden sm:flex items-center space-x-3 text-[11px] text-[#5c4943]">
             <span className="inline-flex items-center gap-1.5 font-medium text-[#5b3239]">
               <span className="w-1.5 h-1.5 rounded-full bg-[#9a5967] animate-pulse"></span>
-              Greenslopes, Brisbane
+              Stones Corner, Brisbane
             </span>
             <span className="text-[#cbb8a9]">|</span>
-            <span className="text-[#6e594f]">Suite 3 · 412 Logan Road</span>
+            <span className="text-[#6e594f]">Shop 19, Stones Corner Village · 405 Logan Road</span>
             <span className="text-[#cbb8a9]">|</span>
             <a href="tel:+61402148437" className="text-[#5c4943] hover:text-[#9a5967] font-medium transition-colors">
               +61 402 148 437

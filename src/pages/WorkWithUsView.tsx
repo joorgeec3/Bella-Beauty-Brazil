@@ -13,7 +13,7 @@ export const WorkWithUsView: React.FC<WorkWithUsViewProps> = ({ language }) => {
     phone: '',
     role: 'Beauty Trainer',
     experience: '1-3 years',
-    location: 'Greenslopes',
+    location: 'Stones Corner',
     notes: '',
   });
   const [submitted, setSubmitted] = useState(false);
@@ -29,7 +29,7 @@ export const WorkWithUsView: React.FC<WorkWithUsViewProps> = ({ language }) => {
         phone: '',
         role: 'Beauty Trainer',
         experience: '1-3 years',
-        location: 'Greenslopes',
+        location: 'Stones Corner',
         notes: '',
       });
     }, 4000);
@@ -86,7 +86,7 @@ export const WorkWithUsView: React.FC<WorkWithUsViewProps> = ({ language }) => {
                 </div>
                 <div className="flex items-center space-x-2 text-neutral-800">
                   <Sparkles className="w-4 h-4 text-[#9a5967]" />
-                  <span className="font-semibold text-xs">{language === 'en' ? 'Welcoming studio in Brisbane (Greenslopes)' : language === 'pt' ? 'Estúdio acolhedor em Brisbane (Greenslopes)' : 'Estudio acogedor en Brisbane (Greenslopes)'}</span>
+                  <span className="font-semibold text-xs">{language === 'en' ? 'Welcoming studio in Brisbane (Stones Corner)' : language === 'pt' ? 'Estúdio acolhedor em Brisbane (Stones Corner)' : 'Estudio acogedor en Brisbane (Stones Corner)'}</span>
                 </div>
               </div>
             </div>

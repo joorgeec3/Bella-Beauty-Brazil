@@ -18,23 +18,23 @@ export const LocationsView: React.FC<LocationsViewProps> = ({
       <div className="relative bg-neutral-900 text-white py-16 lg:py-24 text-center overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <p className="text-xs uppercase tracking-widest text-[#efb7c8] mb-2 font-bold">
-            Greenslopes, Brisbane · Australia
+            Stones Corner, Brisbane · Australia
           </p>
           <h1 className="font-raleway text-3xl sm:text-5xl font-light uppercase tracking-wider text-white">
             {language === 'en' ? 'Location & Hours' : language === 'pt' ? 'Local e horários' : 'Ubicación y horarios'}
           </h1>
           <p className="font-montserrat text-sm text-neutral-300 mt-3 max-w-md mx-auto">
             {language === 'en'
-              ? 'Visit our Greenslopes studio and enjoy signature Bella Beauty Brazil care.'
-              : language === 'pt' ? 'Visite nosso estúdio em Greenslopes e desfrute do cuidado exclusivo Bella Beauty Brazil.'
-              : 'Visita nuestro estudio en Greenslopes y disfruta del cuidado exclusivo de Bella Beauty Brazil.'}
+              ? 'Visit our Stones Corner studio and enjoy signature Bella Beauty Brazil care.'
+              : language === 'pt' ? 'Visite nosso estúdio em Stones Corner e desfrute do cuidado exclusivo Bella Beauty Brazil.'
+              : 'Visita nuestro estudio en Stones Corner y disfruta del cuidado exclusivo de Bella Beauty Brazil.'}
           </p>
           <p className="font-montserrat text-xs text-neutral-400 mt-3 max-w-2xl mx-auto leading-relaxed">
             {language === 'en'
-              ? 'Convenient for clients across Brisbane Southside, including Stones Corner, Coorparoo, Holland Park, Annerley, Tarragindi and Woolloongabba, welcoming visitors from Mount Gravatt, Upper Mount Gravatt, Carina, Carindale, Camp Hill, Sunnybank, Eight Mile Plains and Greater Brisbane.'
+              ? 'Convenient for clients across Brisbane Southside, including Greenslopes, Coorparoo, Holland Park, Annerley, Tarragindi and Woolloongabba, welcoming visitors from Mount Gravatt, Upper Mount Gravatt, Carina, Carindale, Camp Hill, Sunnybank, Eight Mile Plains and Greater Brisbane.'
               : language === 'pt'
-              ? 'Prático para clientes do sul de Brisbane, incluindo Stones Corner, Coorparoo, Holland Park, Annerley, Tarragindi e Woolloongabba, recebendo clientes de Mount Gravatt, Upper Mount Gravatt, Carina, Carindale, Camp Hill, Sunnybank, Eight Mile Plains e de outras regiões de Greater Brisbane.'
-              : 'Práctico para clientas del sur de Brisbane, incluidos Stones Corner, Coorparoo, Holland Park, Annerley, Tarragindi y Woolloongabba, atendiendo a clientas de Mount Gravatt, Upper Mount Gravatt, Carina, Carindale, Camp Hill, Sunnybank, Eight Mile Plains y otras zonas de Greater Brisbane.'}
+              ? 'Prático para clientes do sul de Brisbane, incluindo Greenslopes, Coorparoo, Holland Park, Annerley, Tarragindi e Woolloongabba, recebendo clientes de Mount Gravatt, Upper Mount Gravatt, Carina, Carindale, Camp Hill, Sunnybank, Eight Mile Plains e de outras regiões de Greater Brisbane.'
+              : 'Práctico para clientas del sur de Brisbane, incluidos Greenslopes, Coorparoo, Holland Park, Annerley, Tarragindi y Woolloongabba, atendiendo a clientas de Mount Gravatt, Upper Mount Gravatt, Carina, Carindale, Camp Hill, Sunnybank, Eight Mile Plains y otras zonas de Greater Brisbane.'}
           </p>
           <div className="w-16 h-0.5 bg-[#9a5967] mx-auto mt-4" />
         </div>
@@ -44,7 +44,7 @@ export const LocationsView: React.FC<LocationsViewProps> = ({
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {LOCATIONS.map((loc) => {
-            const locPhoto = siteImages.locations.greenslopes;
+            const locPhoto = siteImages.hero.mainBella;
             return (
               <div
                 key={loc.id}

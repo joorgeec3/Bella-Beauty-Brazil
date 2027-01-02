@@ -17,7 +17,7 @@ O projeto usa React 19, Vite, TypeScript, Tailwind CSS v4 e `lucide-react`. A pr
 
 O booking oficial é `https://bookings.gettimely.com/bellabrazil/bb/book`. Preços e durações visíveis no catálogo foram confirmados no Timely e são exibidos em AUD. O site não simula checkout nem agendamento. Serviços apontam para o booking oficial; cursos usam `Enquire` para manter compra e pagamento em ambiente seguro.
 
-Contato: Livia Rego · Suite 3, 412 Logan Road, Greenslopes, QLD 4120, Australia · +61 402 148 437 · livia.anjos14@gmail.com. Instagram: [@bellabeautybrazil](https://www.instagram.com/bellabeautybrazil/).
+Contato: Livia Rego · Shop 19, Stones Corner Village, 405 Logan Road, Stones Corner, QLD 4120, Australia · +61 402 148 437 · livia.anjos14@gmail.com. Instagram: [@bellabeautybrazil](https://www.instagram.com/bellabeautybrazil/).
 
 ## Arquivos de auditoria
 

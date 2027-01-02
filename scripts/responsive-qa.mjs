@@ -56,7 +56,7 @@ try {
     });
     await run(width + 'px services directory', async () => {
       await visit('/services');
-      assert(await page.getByRole('heading', {name:/Beauty Treatments in Greenslopes, Brisbane/i}).count() > 0);
+      assert(await page.getByRole('heading', {name:/Beauty Treatments in Stones Corner, Brisbane/i}).count() > 0);
       assert(await page.locator('a[href$="/services/categories/waxing"]').count() > 0);
       assert(await page.locator('a[href*="gettimely.com"]').count() > 0);
       if(width < 1024){

@@ -12,7 +12,7 @@ const founderStory: Record<Language, { tagline: string; paragraphs: string[] }> 
   "en": {
     "tagline": "Brazilian heart. Personal care. Beauty that feels like you.",
     "paragraphs": [
-      "Hi, I’m Livia Rego, founder of Bella Beauty Brazil, brow specialist, cosmetic tattoo artist and beauty educator based in Greenslopes, Brisbane.",
+      "Hi, I’m Livia Rego, founder of Bella Beauty Brazil, brow specialist, cosmetic tattoo artist and beauty educator based in Stones Corner, Brisbane.",
       "Originally from the Amazon region of Brazil, I moved to Australia looking for new challenges. With a background in foreign trade and air cargo sales, I never imagined beauty would become such a meaningful part of my life.",
       "Brisbane has been my home for 11 years, and I now have 9 years of experience in beauty, specialising in brows, microblading and cosmetic tattooing.",
       "I built Bella Beauty Brazil from a home-based business, growing through personal connections, loyal clients and the care I put into every appointment.",
@@ -26,7 +26,7 @@ const founderStory: Record<Language, { tagline: string; paragraphs: string[] }> 
   "pt": {
     "tagline": "Coração brasileiro. Cuidado pessoal. Beleza que combina com você.",
     "paragraphs": [
-      "Oi, sou Livia Rego, fundadora da Bella Beauty Brazil, especialista em sobrancelhas, tatuagem cosmética e educadora na área da beleza em Greenslopes, Brisbane.",
+      "Oi, sou Livia Rego, fundadora da Bella Beauty Brazil, especialista em sobrancelhas, tatuagem cosmética e educadora na área da beleza em Stones Corner, Brisbane.",
       "Sou da região amazônica do Brasil e me mudei para a Austrália em busca de novos desafios. Com experiência em comércio exterior e vendas de carga aérea, nunca imaginei que a beleza se tornaria uma parte tão importante da minha vida.",
       "Moro em Brisbane há 11 anos e tenho 9 anos de experiência na beleza, com especialização em sobrancelhas, microblading e tatuagem cosmética.",
       "Comecei a Bella Beauty Brazil atendendo em casa e cresci por meio de conexões pessoais, clientes fiéis e do cuidado que dedico a cada atendimento.",
@@ -40,7 +40,7 @@ const founderStory: Record<Language, { tagline: string; paragraphs: string[] }> 
   "es": {
     "tagline": "Corazón brasileño. Atención personal. Belleza que se siente como tú.",
     "paragraphs": [
-      "Hola, soy Livia Rego, fundadora de Bella Beauty Brazil, especialista en cejas, artista de tatuaje cosmético y educadora de belleza en Greenslopes, Brisbane.",
+      "Hola, soy Livia Rego, fundadora de Bella Beauty Brazil, especialista en cejas, artista de tatuaje cosmético y educadora de belleza en Stones Corner, Brisbane.",
       "Soy originaria de la región amazónica de Brasil y me mudé a Australia en busca de nuevos desafíos. Con experiencia en comercio exterior y ventas de carga aérea, nunca imaginé que la belleza llegaría a ser una parte tan importante de mi vida.",
       "Brisbane es mi hogar desde hace 11 años y tengo 9 años de experiencia en belleza, especializada en cejas, microblading y tatuaje cosmético.",
       "Comencé Bella Beauty Brazil desde casa y crecí gracias a las conexiones personales, a clientas fieles y al cuidado que pongo en cada cita.",
@@ -95,7 +95,7 @@ export const AboutUsView: React.FC<AboutUsViewProps> = ({ onOpenAppointment, lan
                 {language === 'en' ? 'Bella Beauty Brazil specialises in brows, lashes, cosmetic tattooing and skin treatments. Founded by Livia Rego, our studio brings expertise, precision and personalised care to Brisbane.' : language === 'pt' ? 'A Bella Beauty Brazil é especializada em sobrancelhas, cílios, tatuagem cosmética e tratamentos para a pele. Fundada por Livia Rego, nosso estúdio une técnica, precisão e cuidado personalizado em Brisbane.' : 'Bella Beauty Brazil se especializa en cejas, pestañas, tatuaje cosmético y tratamientos para la piel. Fundado por Livia Rego, nuestro estudio ofrece técnica, precisión y atención personalizada en Brisbane.'}
               </p>
               <p>
-                {language === 'en' ? 'With a serene, welcoming space in Greenslopes, our commitment is to deliver careful treatments that enhance your natural beauty and confidence.' : language === 'pt' ? 'Com um espaço acolhedor em Greenslopes, nosso compromisso é oferecer tratamentos cuidadosos que realçam sua beleza e confiança naturais.' : 'Con un espacio acogedor en Greenslopes, nuestro compromiso es ofrecer tratamientos cuidadosos que realcen tu belleza y confianza naturales.'}
+                {language === 'en' ? 'With a serene, welcoming space in Stones Corner, our commitment is to deliver careful treatments that enhance your natural beauty and confidence.' : language === 'pt' ? 'Com um espaço acolhedor em Stones Corner, nosso compromisso é oferecer tratamentos cuidadosos que realçam sua beleza e confiança naturais.' : 'Con un espacio acogedor en Stones Corner, nuestro compromiso es ofrecer tratamientos cuidadosos que realcen tu belleza y confianza naturales.'}
               </p>
             </div>
 
@@ -124,7 +124,7 @@ export const AboutUsView: React.FC<AboutUsViewProps> = ({ onOpenAppointment, lan
 
         {/* The client's complete approved founder story (October 2026 PDF). */}
         <section aria-labelledby="meet-livia-story" className="mb-16 sm:mb-20 rounded-2xl border border-[#e8d6d5] bg-white p-6 sm:p-10 shadow-sm">
-          <p className="font-montserrat text-xs uppercase tracking-[0.18em] text-[#9a5967] font-semibold">Bella Beauty Brazil · Greenslopes</p>
+          <p className="font-montserrat text-xs uppercase tracking-[0.18em] text-[#9a5967] font-semibold">Bella Beauty Brazil · Stones Corner</p>
           <h2 id="meet-livia-story" className="font-raleway text-2xl sm:text-3xl font-semibold text-[#5b3239] mt-3">
             {language === 'en' ? 'Meet Livia' : language === 'pt' ? 'Conheça Livia' : 'Conoce a Livia'}
           </h2>
